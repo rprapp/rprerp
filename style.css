@@ -1,0 +1,122 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+ --ink:#10223a; --ink2:#49607d; --line:#e4e9f0; --bg:#ffffff; --soft:#f4f7fb;
+ --brand:#0f6b5c; --brand2:#0b8f78; --amber:#f06c1e; --gold:#fff4e8;
+ --med:#1565c0; --sup:#1f8a4c; --clo:#8e3bb0;
+ --f:'Inter',-apple-system,Segoe UI,Roboto,sans-serif;
+ --d:'Space Grotesk','Inter',sans-serif;
+}
+body{font-family:var(--f);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+/* header */
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:9}
+.hrow{display:flex;align-items:center;gap:28px;height:76px}
+.logo{display:flex;align-items:center;gap:11px}
+.mark{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand2));
+ color:#fff;font-family:var(--d);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:17px}
+.logo b{font-family:var(--d);font-size:19px;letter-spacing:-.2px;display:block;line-height:1.1}
+.logo span{font-size:10.5px;letter-spacing:1.3px;color:var(--ink2);text-transform:uppercase}
+nav{display:flex;gap:4px;margin-left:8px}
+nav a{padding:9px 15px;border-radius:8px;font-size:14.5px;color:var(--ink2);text-decoration:none;font-weight:500}
+nav a.on{background:#e8f3f0;color:var(--brand);font-weight:600}
+nav a.soon{color:#9aa7b8}
+.pill{font-size:9.5px;background:#eef1f5;color:#7b8798;padding:2px 6px;border-radius:99px;margin-left:6px;
+ letter-spacing:.5px;font-weight:700;vertical-align:1px}
+.ract{margin-left:auto;display:flex;gap:10px;align-items:center}
+.btn{padding:11px 19px;border-radius:9px;font-size:14.5px;font-weight:600;text-decoration:none;display:inline-block}
+.gh{border:1.5px solid var(--line);color:var(--ink)}
+.go{background:var(--amber);color:#fff}
+.gb{background:var(--brand);color:#fff}
+/* tabs strip */
+.tabs{background:var(--soft);border-bottom:1px solid var(--line)}
+.tabrow{display:flex;gap:34px}
+.tab{padding:14px 2px;font-size:14px;font-weight:600;color:var(--ink2);border-bottom:3px solid transparent;text-decoration:none}
+.tab.on{color:var(--brand);border-bottom-color:var(--brand)}
+h1{font-family:var(--d);font-size:46px;line-height:1.08;letter-spacing:-1.3px;max-width:15ch}
+h2{font-family:var(--d);font-size:28px;letter-spacing:-.6px}
+h3{font-family:var(--d);font-size:18px;letter-spacing:-.2px}
+.lead{font-size:17.5px;color:var(--ink2);max-width:52ch;line-height:1.6;margin-top:16px}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--brand)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid var(--line);border-radius:14px;padding:24px;background:#fff}
+.ico{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:14px}
+.card p{color:var(--ink2);font-size:14.5px;line-height:1.58;margin-top:8px}
+.card ul{list-style:none;margin-top:14px;display:flex;flex-direction:column;gap:7px}
+.card li{font-size:13.5px;color:var(--ink2);padding-left:20px;position:relative}
+.card li:before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:700}
+.more{margin-top:18px;font-size:14px;font-weight:600;color:var(--brand);text-decoration:none;display:block}
+.pricebox{background:linear-gradient(150deg,#0f6b5c,#0a4f44);color:#fff;border-radius:16px;padding:30px}
+.pricebox .big{font-family:var(--d);font-size:31px;letter-spacing:-.8px}
+.pricebox p{opacity:.88;font-size:14.5px;line-height:1.6;margin-top:10px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:13px 14px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:11.5px;letter-spacing:.9px;text-transform:uppercase;color:var(--ink2);font-weight:700}
+td.n{font-variant-numeric:tabular-nums;text-align:center}
+th.n{text-align:center}
+.plan{font-family:var(--d);font-weight:700}
+.rs{font-family:var(--d);font-size:17px}
+.yr{color:var(--ink2);font-size:12px}
+.tick{color:var(--brand);font-weight:700}
+.no{color:#c9d2dc}
+.best{background:#fffaf4}
+.tagbest{background:var(--amber);color:#fff;font-size:10px;padding:2px 7px;border-radius:99px;margin-left:7px;letter-spacing:.4px;font-weight:700}
+.strip{display:flex;gap:26px;flex-wrap:wrap;margin-top:18px}
+.strip span{font-size:14px;color:var(--ink2)}
+.strip b{color:var(--brand)}
+footer{background:#0b1726;color:#8ea2b8;font-size:13px;padding:30px 0;margin-top:0}
+.soonbox{border:1.5px dashed #c7d2e0;border-radius:14px;padding:26px;background:var(--soft)}
+
+/* ── phone ───────────────────────────────────────────────────────── */
+@media (max-width:900px){
+  .wrap{padding:0 18px}
+  .hrow{height:auto;flex-wrap:wrap;gap:12px;padding:14px 0}
+  nav{order:3;width:100%;margin-left:0;overflow-x:auto;gap:2px}
+  nav a{white-space:nowrap;padding:8px 11px;font-size:13.5px}
+  .ract{margin-left:auto}
+  .ract .gh{display:none}
+  .btn{padding:10px 15px;font-size:13.5px}
+  .tabrow{gap:18px;overflow-x:auto}
+  .tab{white-space:nowrap;font-size:13.5px}
+  h1{font-size:31px!important;letter-spacing:-.7px;max-width:none}
+  h2{font-size:22px}
+  .lead{font-size:15.5px;max-width:none}
+  .wrap[style]{display:block!important;padding-top:30px!important;padding-bottom:34px!important}
+  .grid3{grid-template-columns:1fr!important;gap:14px}
+  .wrap > div[style*="grid"]{display:block!important}
+  .wrap > div[style*="grid"] > *{margin-bottom:16px}
+  .pricebox{margin-top:22px}
+  .pricebox .big{font-size:25px}
+  table{font-size:13px}
+  /* ⚠ ONLY THE BIG COMPARISON TABLE GETS A MINIMUM WIDTH, and only because it
+     sits in a box that scrolls sideways by itself. The first version put this
+     on EVERY table, which caught the two small add-on tables inside the cards
+     on the pricing page - they have no scroller, so they pushed the whole page
+     to 663px on a 412px phone and the page scrolled sideways. */
+  .tblscroll table{min-width:620px}
+  .tblscroll{overflow-x:auto}
+  .strip{gap:10px;flex-direction:column;margin-top:14px}
+  footer{font-size:12px;line-height:1.6}
+}
+
+/* ── live site additions ─────────────────────────────────────────── */
+html{scroll-behavior:smooth}
+a{color:inherit}
+.wa{background:#1f9d55}
+.quiet{color:var(--ink2);font-size:13.5px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.section{padding:52px 32px}
+.band{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.faq{border-top:1px solid var(--line);padding:16px 0}
+.faq b{display:block;margin-bottom:5px}
+.faq p{color:var(--ink2);font-size:14.5px;line-height:1.6}
+footer a{color:#cbd8e6;text-decoration:none}
+footer .fcols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:26px}
+footer h4{color:#fff;font-family:var(--d);font-size:13px;margin-bottom:9px;letter-spacing:.3px}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+@media (max-width:900px){
+  .hero-grid,.two,.three,footer .fcols{display:block!important}
+  .hero-grid>*,.two>*,.three>*,footer .fcols>*{margin-bottom:18px}
+  .section{padding:30px 18px}
+}
