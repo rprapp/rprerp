@@ -5,6 +5,10 @@
 // If that file cannot be reached, the values below are shown instead - a page must
 // never print an empty phone number.
 // ⚠ This file holds no password: the database login stays in the ERP's own config.php.
+// Browsers must ask for a fresh copy of every page each time (a quick check, only
+// re-sent if it changed). Without this, Chrome kept showing an OLD home page it had
+// saved earlier, while the server was already sending the new one (9 Dec 2026).
+if (!headers_sent()) { header('Cache-Control: no-cache, must-revalidate'); }
 $__app = getenv('RPR_APP_DIR') ?: '/var/www/rprapp';
 if (is_file($__app . '/lib_site_info.php')) {
     try { require_once $__app . '/lib_site_info.php'; } catch (Throwable $e) { }
