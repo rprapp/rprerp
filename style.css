@@ -150,6 +150,17 @@ figure.shot figcaption{font-size:13px;color:var(--ink2);margin-top:10px;text-ali
 .note{font-size:12.5px;color:var(--ink2);margin-top:10px}
 
 /* modules */
+.ddh{grid-column:1/-1;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut,#5b6b7f);padding:10px 12px 2px;border-top:1px solid var(--line);margin-top:6px}
+.tlink{text-decoration:none;color:inherit;display:block}
+.tlink:hover{transform:translateY(-2px)}
+.works{background:#fff;border-bottom:1px solid var(--line)}
+.works .wrap{display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:center;padding-top:26px;padding-bottom:26px}
+.works .wh b{display:block;font-family:var(--d);font-size:17px;margin-top:4px}
+.wl{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 22px}
+.wi{display:flex;gap:11px;align-items:center}
+.wi .tile{width:38px;height:38px;border-radius:11px;flex:none}
+.wi b{display:block;font-size:14px}
+.wi small{display:block;font-size:12.5px;color:var(--ink2);line-height:1.4}
 .mods{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
 .mod{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
 .mod .tile{width:42px;height:42px;border-radius:12px}
@@ -245,14 +256,14 @@ footer .about{margin-top:14px;line-height:1.7}
 
 /* ── tablet and phone ── */
 @media (max-width:1060px){
-  .g4,.mods{grid-template-columns:repeat(2,1fr)}
+  .g4,.mods,.wl{grid-template-columns:repeat(2,1fr)}
   .trust .wrap{grid-template-columns:repeat(2,auto);justify-content:start}
   nav.main{display:none}
   .burger{display:flex}
 }
 @media (max-width:900px){
   .wrap{padding:0 18px}
-  .hero .wrap,.hero .wrap.tw,.flow,.flow.rev,.pricebox,.g2,.faqs,footer .cols{grid-template-columns:1fr}
+  .works .wrap,.hero .wrap,.hero .wrap.tw,.flow,.flow.rev,.pricebox,.g2,.faqs,footer .cols{grid-template-columns:1fr}
   .flow.rev>.txt{order:0}
   .g3,.steps{grid-template-columns:1fr}
   h1{font-size:34px;letter-spacing:-.8px}
@@ -267,7 +278,7 @@ footer .about{margin-top:14px;line-height:1.7}
   .pricebox .big{font-size:36px}
 }
 @media (max-width:560px){
-  .g4,.mods{grid-template-columns:1fr}
+  .g4,.mods,.wl{grid-template-columns:1fr}
   .hact .go{padding:9px 14px;font-size:13px}
   .logo .sub{display:none}
   .trust .wrap{grid-template-columns:1fr}
