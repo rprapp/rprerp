@@ -7,67 +7,71 @@ if (!$P || trim((string)$P['body']) === '') { http_response_code(404); }
 $LT = $P['title'] ?? 'Page not found';
 ?><!doctype html>
 <html lang="en"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title><?= e($LT) ?> &mdash; RPR ERP</title>
 <meta name="description" content="<?= e($LT) ?> of RPR ERP.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
-<?php /* ?v= is the file's own save time: a browser that kept the old style.css is
-     made to fetch the new one the moment it changes (9 Dec 2026 - the old cached copy
-     showed the new pictures at full size). */ ?>
+<meta name="theme-color" content="#12233f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="/style.css?v=<?= @filemtime(__DIR__ . '/style.css') ?>">
-<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
-<link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png?v=2">
-<link rel="apple-touch-icon" href="/img/icon-180.png?v=2">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml"><link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png?v=2"><link rel="apple-touch-icon" href="/img/icon-180.png?v=2">
+<style>:root{--wash1:#e8f1fd;--acc:#c2410c}</style>
 </head><body>
-
-<header><div class="wrap"><div class="hrow">
- <a class="logo" href="/" style="text-decoration:none">
-   <div class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5 4.6 4h14.8L21 9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M3 9.5c0 1.5 1.2 2.5 2.6 2.5S8.2 11 8.2 9.5c0 1.5 1.2 2.5 2.6 2.5h2.4c1.4 0 2.6-1 2.6-2.5 0 1.5 1.2 2.5 2.6 2.5S21 11 21 9.5" fill="currentColor"/><path d="M5 12.5V20h14v-7.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="10" y="15" width="4" height="5" fill="currentColor"/></svg></div>
-   <div><b>RPR ERP</b><span>Shop Software</span></div>
- </a>
- <div class="ract">
-   <a class="btn gh" href="https://pos.rprtech.in">Shop login</a>
-   <a class="btn go" href="<?= e($S['wa_link']) ?>">Book a free demo</a>
+<header><div class="wrap hrow">
+ <a class="logo" href="/"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5 4.6 4h14.8L21 9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M3 9.5c0 1.5 1.2 2.5 2.6 2.5S8.2 11 8.2 9.5c0 1.5 1.2 2.5 2.6 2.5h2.4c1.4 0 2.6-1 2.6-2.5 0 1.5 1.2 2.5 2.6 2.5S21 11 21 9.5" fill="currentColor"/><path d="M5 12.5V20h14v-7.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="10" y="15" width="4" height="5" fill="currentColor"/></svg></span><span><b>RPR ERP</b><span class="sub">Shop software</span></span></a>
+ <nav class="main">
+  <a href="/">Home</a>
+  <div class="dd"><button type="button">Solutions <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="ddm"><a href="/medical"><span class="tile c1"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12.5l8-8a4.95 4.95 0 0 1 7 7l-8 8a4.95 4.95 0 0 1-7-7z"/><path d="M8.5 8.5l7 7"/></svg></span><span><b>Medical shops</b><small>Batch, expiry, substitutes, hospital link</small></span></a><a href="/supermarket"><span class="tile c2"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="17" cy="19" r="2"/><path d="M17 17H6V3H4M6 5l14 1-1 7H6"/></svg></span><span><b>Supermarkets</b><small>Offers, held bills, packing, day close</small></span></a><a href="/cloth"><span class="tile c4"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4l6 2v5h-3v8a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1v-8H3V6l6-2a3 3 0 0 0 6 0"/></svg></span><span><b>Cloth stores</b><small>Sizes and colours, barcodes, tills</small></span></a></div></div>
+  <a href="/pricing">Pricing</a>
+  <a href="<?= e($S['wa_link']) ?>">Contact</a>
+ </nav>
+ <div class="hact">
+  <a class="btn gh" href="https://pos.rprtech.in">Shop login</a>
+  <a class="btn go" href="<?= e($S['wa_link']) ?>">Book a free demo</a>
+  <details class="mnav"><summary class="burger" aria-label="Menu"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg></summary><div class="mpanel">
+   <a href="/">Home</a><a href="/medical">Medical shops</a><a href="/supermarket">Supermarkets</a><a href="/cloth">Cloth stores</a><a href="/pricing">Pricing</a><a href="https://pos.rprtech.in">Shop login</a></div></details>
  </div>
-</div></div></header>
-<div class="tabs"><div class="wrap"><div class="tabrow"><a class="tab" href="/">Overview</a><a class="tab" href="medical">Medical Shop</a><a class="tab" href="supermarket">Supermarket</a><a class="tab" href="cloth">Cloth Store</a><a class="tab" href="pricing">Pricing</a></div></div></div>
-<div class="wrap section legal">
-<div class="eyebrow">Policies</div>
-<h1 style="margin-top:12px;font-size:38px;max-width:none"><?= e($LT) ?></h1>
+</div></header>
+<section class="section"><div class="wrap">
+<div class="crumb"><a href="/">Home</a> &rsaquo; Policies</div><div class="eyebrow">Policies</div>
+<h1 style="font-size:40px"><?= e($LT) ?></h1>
 <?php if ($P && trim((string)$P['body']) !== ''): ?>
-<p class="quiet">Last updated <?= e(date('d M Y', strtotime($P['updated_at']))) ?></p>
+<p class="lead" style="font-size:14px">Last updated <?= e(date('d M Y', strtotime($P['updated_at']))) ?></p>
 <div class="legal-body"><?= rprLegalHtml($P['body']) ?></div>
 <?php else: ?>
 <p class="lead">This page could not be found. Please see the links at the foot of the page.</p>
 <?php endif; ?>
-<p class="quiet" style="margin-top:28px">Other policies: <a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">Terms &amp; Conditions</a> &middot; <a href="/refund">Refund &amp; Cancellation</a></p>
-</div>
+<p class="note" style="margin-top:28px">Other policies: <a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">Terms &amp; Conditions</a> &middot; <a href="/refund">Refund &amp; Cancellation</a></p>
+</div></section>
 
-<footer><div class="wrap"><div class="fcols">
- <div>
-   <h4><?= e($S['seller_brand']) ?></h4>
-   <p>Shop software for medical shops, supermarkets and cloth stores.<br>
-      From the group of <?= e($S['seller_name']) ?>.<br>
-      ISO 9001:2015 &middot; ISO 14001:2015 &middot; ISO 45001:2018 &middot; SMETA 2-Pillar</p>
+<footer><div class="wrap">
+ <div class="cols">
+  <div>
+   <a class="logo" href="/"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5 4.6 4h14.8L21 9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M3 9.5c0 1.5 1.2 2.5 2.6 2.5S8.2 11 8.2 9.5c0 1.5 1.2 2.5 2.6 2.5h2.4c1.4 0 2.6-1 2.6-2.5 0 1.5 1.2 2.5 2.6 2.5S21 11 21 9.5" fill="currentColor"/><path d="M5 12.5V20h14v-7.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="10" y="15" width="4" height="5" fill="currentColor"/></svg></span><span><b>RPR ERP</b><span class="sub">Shop software</span></span></a>
+   <p class="about">Billing, stock, GST and accounts for medical shops, supermarkets and cloth stores &mdash; one shop or many.<br>
+   A product of <?= e($S['seller_brand']) ?>, from the group of <?= e($S['seller_name']) ?> &middot; ISO 9001 &middot; ISO 14001 &middot; ISO 45001 &middot; SMETA</p>
    <?php if (array_filter(array_intersect_key($S, RPR_SITE_SOCIAL_FALLBACK))): ?><div class="social">
    <?php foreach (RPR_SITE_SOCIAL_FALLBACK as $k => $w): if ($S[$k] === '') continue; ?><a href="<?= e($S[$k]) ?>" target="_blank" rel="noopener" aria-label="<?= e($w) ?>" title="<?= e($w) ?>"><?= site_icon($k) ?></a><?php endforeach; ?>
    </div><?php endif; ?>
- </div>
- <div><h4>Talk to us</h4><ul>
+  </div>
+  <div><h4>Software for</h4><ul><li><a href="/medical">Medical shops</a></li><li><a href="/supermarket">Supermarkets</a></li><li><a href="/cloth">Cloth stores</a></li><li><a href="/pricing">Plans &amp; prices</a></li><li><a href="https://pos.rprtech.in">Shop login</a></li></ul></div>
+  <div><h4>Talk to us</h4><ul>
    <?php foreach ($S['care_list'] as $ph): ?><li><a href="<?= e(site_tel($ph)) ?>"><?= e($ph) ?></a></li><?php endforeach; ?>
    <li><a href="mailto:<?= e($S['seller_email']) ?>"><?= e($S['seller_email']) ?></a></li>
-   <li><a href="<?= e($S['wa_link']) ?>">WhatsApp us</a></li>
-   <li class="hrs"><?= e($S['site_care_hours']) ?></li></ul></div>
- <div><h4>Also from RPR</h4><ul>
-   <li><a href="https://rprtech.in">Custom software &mdash; rprtech.in</a></li>
-   <li><a href="https://rprcare.in">Clinic software &mdash; rprcare.in</a></li>
-   <li><a href="https://pos.rprtech.in">Shop login</a></li></ul>
-   <h4 style="margin-top:14px">Policies</h4><ul>
-   <li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms &amp; Conditions</a></li><li><a href="/refund">Refund &amp; Cancellation</a></li></ul></div>
-</div>
-<p class="legal-line"><?= e($S['seller_name']) ?> &middot; <?= e($S['seller_address']) ?> &middot; GSTIN <?= e($S['seller_gstin']) ?><?= $S['company_cin'] !== '' ? ' &middot; CIN ' . e($S['company_cin']) : '' ?> &middot; <?= e($S['site_locations']) ?></p>
+   <li><a href="<?= e($S['wa_link']) ?>">WhatsApp us</a></li><li><?= e($S['site_care_hours']) ?></li></ul></div>
+  <div><h4>Policies</h4><ul><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms &amp; Conditions</a></li><li><a href="/refund">Refund &amp; Cancellation</a></li></ul>
+   <h4 style="margin-top:18px">Also from RPR</h4><ul><li><a href="https://rprcare.in">RPR Care &mdash; clinics</a></li><li><a href="https://rprtech.in">Custom software</a></li></ul></div>
+ </div>
+ <div class="legal-line"><span>&copy; <?= date('Y') ?> <?= e($S['seller_name']) ?> &middot; <?= e($S['seller_address']) ?> &middot; GSTIN <?= e($S['seller_gstin']) ?><?= $S['company_cin'] !== '' ? ' &middot; CIN ' . e($S['company_cin']) : '' ?></span><span><?= e($S['site_locations']) ?></span></div>
 </div></footer>
+<div class="fab">
+ <details><summary><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 17v.01M12 13.5a1.5 1.5 0 0 1 1-1.5 2.6 2.6 0 1 0-3-4"/></svg> Help</summary><div class="pop">
+  <h6>Talk to a person</h6>
+  <?php foreach ($S['care_list'] as $ph): ?><a href="<?= e(site_tel($ph)) ?>"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> Call us<small><?= e($ph) ?></small></a><?php endforeach; ?>
+  <a href="<?= e($S['wa_link']) ?>" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg> WhatsApp<small><?= e($S['site_whatsapp']) ?></small></a>
+  <a href="mailto:<?= e($S['seller_email']) ?>"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2zM9 9h1M9 13h6M9 17h6"/></svg> Email<small><?= e($S['seller_email']) ?></small></a>
+  <p><?= e($S['site_care_hours']) ?></p>
+ </div></details>
+ <a class="wa" href="<?= e($S['wa_link']) ?>?text=<?= rawurlencode('Hi, I would like a demo of RPR ERP') ?>" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></a>
+</div>
 </body></html>
