@@ -1,15 +1,1 @@
-# rprerp.in (9 Dec 2026): pages are PHP now, so they can show the details edited
-# on the RPR ERP admin panel. Short links, and every old link still works.
-DirectoryIndex index.php
-Options -MultiViews
-RewriteEngine On
-# Old links (ads, WhatsApp shares) -> the short link, permanently.
-RewriteCond %{THE_REQUEST} \s/+index\.(html|php)[\s?]
-RewriteRule ^ / [R=301,L]
-RewriteCond %{THE_REQUEST} \s/+(medical|supermarket|cloth|pricing)\.(html|php)[\s?]
-RewriteRule ^ /%1 [R=301,L]
-# Short links -> the page.
-RewriteRule ^(medical|supermarket|cloth|pricing)/?$ $1.php [L]
-RewriteRule ^(privacy|terms|refund)/?$ legal.php?p=$1 [L,QSA]
-# The details file is included by the pages, never opened on its own.
-RewriteRule ^_site\.php$ - [F,L]
+
