@@ -153,6 +153,23 @@ figure.shot figcaption{font-size:13px;color:var(--ink2);margin-top:10px;text-ali
 .ddh{grid-column:1/-1;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut,#5b6b7f);padding:10px 12px 2px;border-top:1px solid var(--line);margin-top:6px}
 .tlink{text-decoration:none;color:inherit;display:block}
 .tlink:hover{transform:translateY(-2px)}
+.hero .wrap.ct{grid-template-columns:1fr 1.05fr;align-items:start}
+.ctinfo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.ctinfo a,.ctinfo>div{display:flex;gap:11px;align-items:center;text-decoration:none;color:inherit}
+.ctinfo .tile{width:40px;height:40px;border-radius:11px;flex:none}
+.ctinfo b{display:block;font-size:14.5px}.ctinfo small{display:block;font-size:12.5px;color:var(--ink2)}
+.ctform{padding:28px}
+.ctform h2{font-family:var(--d);font-size:24px;margin:0 0 16px}
+.ctform form{display:grid;gap:14px}
+.ctform label{display:grid;gap:6px;font-size:13.5px;font-weight:600;color:var(--ink2)}
+.ctform input,.ctform select,.ctform textarea{font:inherit;font-weight:400;font-size:15px;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:11px 12px;background:#fff;width:100%;box-sizing:border-box}
+.ctform input:focus,.ctform select:focus,.ctform textarea:focus{outline:2px solid #fdba74;border-color:#f97316}
+.ctform label.bad input,.ctform label.bad select{border-color:#dc2626;background:#fef2f2}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ferr{background:#fef2f2;color:#991b1b;border:1px solid #fecaca;border-radius:10px;padding:10px 12px;margin-bottom:12px;font-size:14px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ctdone{text-align:center;padding:20px 6px}.ctdone .tile{width:56px;height:56px;margin:0 auto 12px}
+.ctdone p{color:var(--ink2);margin:6px 0 18px}
 .works{background:#fff;border-bottom:1px solid var(--line)}
 .works .wrap{display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:center;padding-top:26px;padding-bottom:26px}
 .works .wh b{display:block;font-family:var(--d);font-size:17px;margin-top:4px}
@@ -263,7 +280,7 @@ footer .about{margin-top:14px;line-height:1.7}
 }
 @media (max-width:900px){
   .wrap{padding:0 18px}
-  .works .wrap,.hero .wrap,.hero .wrap.tw,.flow,.flow.rev,.pricebox,.g2,.faqs,footer .cols{grid-template-columns:1fr}
+  .hero .wrap.ct,.f2,.ctinfo,.works .wrap,.hero .wrap,.hero .wrap.tw,.flow,.flow.rev,.pricebox,.g2,.faqs,footer .cols{grid-template-columns:1fr}
   .flow.rev>.txt{order:0}
   .g3,.steps{grid-template-columns:1fr}
   h1{font-size:34px;letter-spacing:-.8px}
