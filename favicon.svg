@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <!-- RPR ERP logo (option B, 7 Dec 2026): orange shop front on navy, for small sizes. -->
+  <rect width="40" height="40" rx="9" fill="#12233F"/>
+  <g transform="translate(6 6) scale(1.1667)"><path d="M3 9.5 4.6 4h14.8L21 9.5" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linejoin="round"/><path d="M3 9.5c0 1.5 1.2 2.5 2.6 2.5S8.2 11 8.2 9.5c0 1.5 1.2 2.5 2.6 2.5h2.4c1.4 0 2.6-1 2.6-2.5 0 1.5 1.2 2.5 2.6 2.5S21 11 21 9.5" fill="#FB923C"/><path d="M5 12.5V20h14v-7.5" fill="none" stroke="#FB923C" stroke-width="2.4"/><rect x="10" y="15" width="4" height="5" fill="#FB923C"/></g>
+</svg>

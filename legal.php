@@ -14,12 +14,18 @@ $LT = $P['title'] ?? 'Page not found';
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="style.css">
+<?php /* ?v= is the file's own save time: a browser that kept the old style.css is
+     made to fetch the new one the moment it changes (9 Dec 2026 - the old cached copy
+     showed the new pictures at full size). */ ?>
+<link rel="stylesheet" href="/style.css?v=<?= @filemtime(__DIR__ . '/style.css') ?>">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png?v=2">
+<link rel="apple-touch-icon" href="/img/icon-180.png?v=2">
 </head><body>
 
 <header><div class="wrap"><div class="hrow">
  <a class="logo" href="/" style="text-decoration:none">
-   <div class="mark">RPR</div>
+   <div class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5 4.6 4h14.8L21 9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M3 9.5c0 1.5 1.2 2.5 2.6 2.5S8.2 11 8.2 9.5c0 1.5 1.2 2.5 2.6 2.5h2.4c1.4 0 2.6-1 2.6-2.5 0 1.5 1.2 2.5 2.6 2.5S21 11 21 9.5" fill="currentColor"/><path d="M5 12.5V20h14v-7.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="10" y="15" width="4" height="5" fill="currentColor"/></svg></div>
    <div><b>RPR ERP</b><span>Shop Software</span></div>
  </a>
  <div class="ract">
