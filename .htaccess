@@ -1,1 +1,20 @@
+# rprerp.in (9 Dec 2026): pages are PHP now, so they can show the details edited
+# on the RPR ERP admin panel. Short links, and every old link still works.
+DirectoryIndex index.php
+Options -MultiViews
+RewriteEngine On
+# Old links (ads, WhatsApp shares) -> the short link, permanently.
+# THE_REQUEST is what the browser asked for, so the inside rewrite below can never
+# loop back into this redirect.
+RewriteCond %{THE_REQUEST} \s/+index\.(html|php)[\s?]
+RewriteRule ^ / [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+(medical|supermarket|cloth|pricing|counter-billing|gst-accounts|multi-branch)\.(html|php)[\s?]
+RewriteRule ^ /%1 [R=301,L]
+# Short links -> the page. Any page that exists as name.php opens at /name, so a new
+# page needs no change here.
+RewriteCond %{DOCUMENT_ROOT}/$1.php -f
+RewriteRule ^([a-z][a-z-]*)/?$ $1.php [L]
+RewriteRule ^(privacy|terms|refund)/?$ legal.php?p=$1 [L,QSA]
+# The details file is included by the pages, never opened on its own.
+RewriteRule ^_site\.php$ - [F,L]
 
